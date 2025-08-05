@@ -35,7 +35,7 @@ function App() {
       <div className="absolute inset-0 bg-overlay" />
       <div className="relative z-10 min-h-screen flex flex-col">
         <div className="flex-1 container mx-auto px-8 md:px-12 lg:px-16 py-12 flex flex-col justify-between">
-          <div className="flex-1 flex items-start pt-16">
+          <div className="hidden flex-1 md:flex items-start pt-16">
             <div className="w-full max-w-2xl">
               <Quote isVisible={!isExpanded} />
             </div>
