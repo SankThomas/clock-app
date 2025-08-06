@@ -53,7 +53,7 @@ export default function TimeDisplay({ locationData, onMoreClick, isExpanded }) {
 
   return (
     <div className="animate-fade-in">
-      <div className="flex flex-col justify-center text-center lg:text-left items-center gap-4 mb-4">
+      <div className="flex flex-col md:flex-row justify-center md:justify-start text-center lg:text-left items-center gap-4 mb-4">
         {isDaytime ? (
           <Sun className="w-8 h-8 text-white" />
         ) : (
@@ -64,7 +64,7 @@ export default function TimeDisplay({ locationData, onMoreClick, isExpanded }) {
         </span>
       </div>
 
-      <div className="flex flex-col items-center gap-6 mb-6">
+      <div className="flex flex-col md:flex-row items-center gap-6 mb-6">
         <div className="flex items-center gap-4">
           <span className="text-white text-8xl md:text-9xl font-black text-shadow">
             {formatTime(currentTime)}
@@ -88,7 +88,7 @@ export default function TimeDisplay({ locationData, onMoreClick, isExpanded }) {
         </button>
       </div>
 
-      <div className="flex flex-col gap-4 items-center justify-between">
+      <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
         <span className="text-white text-base lg:text-xl font-light tracking-wider text-shadow">
           IN {locationData?.city?.toUpperCase() || "LONDON"},{" "}
           {locationData?.country?.toUpperCase() || "UK"}
